@@ -1,0 +1,122 @@
+export default {
+  lang: 'en',
+  ogLocale: 'en_CA',
+  brand: 'Tiktak Heat Packs',
+  skip: 'Skip to main content',
+  menu: 'Menu',
+  navLabel: 'Main',
+  langLabel: 'Language',
+  contactNow: 'Contact Now',
+  nav: { home: 'Home', how: 'How to use', where: 'Where to use', products: 'Product Showcase', contact: 'Contact' },
+  titles: {
+    home: 'Tiktak Heat | Easy to use heat packs',
+    how: 'How to use | Tiktak Heat',
+    privacy: 'Privacy Policy | Tiktak Heat',
+    accessibility: 'Accessibility Statement | Tiktak Heat',
+    notFound: 'Page not found | Tiktak Heat',
+  },
+  descriptions: {
+    home: 'Reusable heat packs that warm up instantly with a simple click. No electricity or microwave needed.',
+    how: 'How to activate, reset and reuse your TikTak heat pack.',
+    privacy: 'How the Tiktak Heat website handles personal information.',
+    accessibility: 'Accessibility of the Tiktak Heat website.',
+  },
+  hero: {
+    title: ['Tiktak Heat', 'Easy to use', 'Heat Packs'],
+    text: 'At TikTakHeat, we offer innovative and eco-friendly heat packs designed for convenience and comfort. Our products provide instant heat with just a simple click, without the need for electricity or microwaves. Made from safe, non-toxic, and reusable materials, TikTakHeat packs are flexible and versatile, allowing you to apply soothing warmth to various areas of your body. Whether for everyday use or specific activities, our heat packs provide a sustainable and practical solution to help keep you warm and relaxed. Experience a more efficient and reliable way to enjoy heat therapy with TikTakHeat!',
+    alt: 'Woman seen from behind wearing a green heat pack across her neck and shoulders',
+  },
+  features: {
+    title: 'Our Heat Packs',
+    items: ['Instant Heat', 'Comfort and Convenience', 'Easy to use', 'Portable and Reusable', 'Long-Lasting Warmth', 'Safety Features'],
+  },
+  where: {
+    title: 'Where to Use Tiktak Heat Products',
+    text: 'Tiktak Heat products provide effective thermotherapy for quick and safe relief in various situations and activities. Whether at home, at work, or outdoors, Tiktak Heat products can serve as a reliable source of warmth and comfort. Here are some common uses for these products.',
+    more: 'Explore More',
+    alt: 'Purple heat pack resting on a woman’s shoulder',
+  },
+  uses: [
+    { title: 'Health and Wellness Relief', items: [
+      ['Muscle and Joint Pain', 'Helps relieve muscle spasms, joint pain, back pain, and muscle tension.'],
+      ['Headaches and Migraines', 'May assist in reducing pain through soothing heat.'],
+      ['Shoulder and Neck Pain', 'Designed to relieve tension and pain in the shoulder and neck area.'],
+      ['Stiff Neck', 'Helps alleviate stiffness in the neck.'],
+      ['Sinus Pain', 'Can contribute to easing sinus pain and pressure.'],
+    ] },
+    { title: 'Outdoor Activities and Sports', items: [
+      ['Camping', 'Adds warmth and comfort during outdoor trips.'],
+      ['Fishing and Hunting', 'Keeps the body warm during extended periods in the cold.'],
+      ['Skiing and Snowmobiling', 'Designed to provide warmth in freezing weather and harsh winter conditions.'],
+      ['Golf and Tennis Elbow', 'May relieve muscle strain and injuries from overuse.'],
+      ['Watching Outdoor Sports', 'Helps maintain body warmth when attending events in open-air venues.'],
+      ['Hiking and Outdoor Activities', 'Provides accessible warmth during hikes or other outdoor activities.'],
+    ] },
+    { title: 'Everyday Use and Other Applications', items: [
+      ['Stadium and Bleacher Seating', 'Keeps you warm while sitting on cold metal or plastic seats.'],
+      ['Sports Injuries', 'May assist in the recovery process by providing targeted heat to sore or injured areas.'],
+      ['General Outdoor Activities', 'Ideal for any outdoor activity where quick warmth is needed.'],
+    ] },
+  ],
+  showcase: {
+    title: 'Product Showcase', prev: 'Previous products', next: 'Next products', close: 'Close', enlarge: 'Enlarge image',
+    alts: [
+      'Two large heat packs, green and blue, each with three sections',
+      'Two heat masks for the face with eye openings, pink and blue',
+      'Six small pocket heat packs in different colours arranged in a circle',
+      'Two rectangular heat packs, pink and yellow, with the metal disk visible',
+      'Pair of orange foot-shaped heat packs with straps',
+      'Green heat pack wrapped around a baby bottle',
+      'Two heart-shaped heat packs, red and purple, marked “I Love You”',
+      'Purple hand-shaped heat pack with a strap',
+    ],
+  },
+  why: {
+    title: 'Why Choose Tiktak Heat?',
+    text: 'Tiktak Heat products are versatile, safe, and effective. They provide instant heat, making them the perfect companions for both everyday use and outdoor activities. With Tiktak Heat, you can enjoy warmth and comfort anytime and anywhere.',
+    noteTitle: 'Note:',
+    note: 'While our heat packs offer comfort and relief, they are not intended to replace professional medical treatment or advice.',
+  },
+  how: {
+    title: 'How to use',
+    alt: 'Pink and yellow heat packs; the round metal disk that starts the heat is visible in the corner of each one',
+    steps: [
+      'No electricity or microwaving is needed with TikTak! It heats up to 130°F/54°C instantly with just a single click. Flexible, safe, and 100% reusable, TikTak can be applied to any part of your body.',
+      'Press and bend the metal disk until you hear a clicking sound. If it doesn’t activate right away, try a few more times.',
+      'The heat from TikTak lasts up to 1 hour, depending on its size and how you use it.',
+      'To reset TikTak, boil it in water until the salt crystals inside completely dissolve and the liquid is clear. Removing it too soon can cause the crystals to harden again, so ensure it’s fully liquefied.',
+      'When using TikTak for the first time, the click may be harder to achieve because of a safety seal on the disk that prevents accidental activation during shipping. Flexing the disk a few times will break this seal. Once broken, one click is all it takes!',
+    ],
+    tips: [
+      'The heat duration improves with repeated use. After about five cycles, TikTak will reach its maximum heating potential.',
+      'For the best results, massage the product after activation to help it contour to your skin. Re-massaging it every 10–15 minutes will keep the pack flexible and extend its heat retention.',
+    ],
+    reuseTitle: 'Reuse Instructions:',
+    reuse: 'Submerge TikTak in boiling water for 15–20 minutes to dissolve the salt crystals. After boiling, hold the corners and shake gently to break down any remaining crystals. Even if you think all the salt has melted, let it boil a little longer to avoid reactivation once cooled.',
+  },
+  footer: {
+    email: 'Contact us via Email', address: 'Address', privacy: 'Privacy Policy', accessibility: 'Accessibility Statement',
+    standAlt: 'Tiktak Heat sales stand in a shopping centre, with boxed heat packs on display',
+  },
+  privacy: {
+    title: 'Privacy Policy',
+    intro: 'This website presents Tiktak Heat products. It has no user accounts, no online store and no forms.',
+    sections: [
+      ['What we receive', ['If you email us, we receive your email address and whatever you write. We use it to answer you.', 'Like any website, our server and the network services that deliver it may process technical data such as your IP address, the page requested and the time, in order to deliver the site and keep it secure.']],
+      ['Cookies and tracking', ['We do not use advertising or analytics cookies. If you choose a language, that choice is saved in your own browser only and is not sent to us.']],
+      ['Sharing', ['We do not sell your personal information.']],
+      ['Your questions and rights', ['To ask what information we hold about you, or to have it corrected or deleted, write to us at {email}.']],
+    ],
+  },
+  accessibility: {
+    title: 'Accessibility Statement',
+    intro: 'At TikTakHeat, we are committed to ensuring that our website is accessible to all individuals, including those with disabilities. Our goal is to provide an inclusive online experience that allows all users to navigate, interact, and engage with our content easily and effectively.',
+    sections: [
+      ['What web accessibility is', ['Web accessibility refers to the design and development of websites, tools, and technologies that can be used and accessed by individuals with disabilities. It aims to provide an equal opportunity for people with diverse abilities to perceive, understand, navigate, and interact with web content.']],
+      ['Accessibility adjustments on this site', ['We aim to follow the WCAG 2.1 level AA guidelines. Some of the adjustments we have implemented include:'], [
+        'Utilizing clear and concise headings for easy navigation', 'Adding descriptive alternative text to images', 'Ensuring color contrast for better visibility', 'Minimizing the use of motion and animations', 'Making the site usable with a keyboard', 'Making the site compatible with various browsers and devices']],
+      ['Requests, issues, and suggestions', ['Your feedback is valuable to us. If you encounter any accessibility barriers on our website or have any suggestions for improvement, please write to us at {email}.']],
+    ],
+  },
+  notFound: { title: 'Page not found', text: 'This page does not exist or has moved.', back: 'Back to the home page' },
+};
