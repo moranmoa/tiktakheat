@@ -8,7 +8,7 @@ import fr from './src/content/fr.mjs';
 
 // Where the site is served. The GitHub workflow sets SITE_URL, for example
 // https://<user>.github.io/<repo> before the domain is connected.
-const LIVE = 'https://www.tiktakheat.com';
+const LIVE = 'https://www.tiktakheat.ca';
 const SITE = (process.env.SITE_URL || LIVE).replace(/\/$/, '');
 const BASE = new URL(SITE).pathname.replace(/\/$/, '');
 const NOINDEX = SITE !== LIVE; // keep trial addresses out of search engines
